@@ -3,7 +3,7 @@
 <html lang="en">
 <head><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Ch07_execise</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
+<title>Ch03_exercise_ans</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
 <style type="text/css">
     pre { line-height: 125%; }
 td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
@@ -7795,455 +7795,201 @@ a.anchor-link {
 </style>
 <!-- End of mermaid configuration --></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
-<main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fce2dfa7">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="2026.12.20.-Python-%EC%8A%A4%ED%84%B0%EB%94%94-1%EC%A3%BC%EC%B0%A8-%EB%B3%B5%EC%8A%B5">2026.12.20. Python 스터디 1주차 복습<a class="anchor-link" href="#2026.12.20.-Python-%EC%8A%A4%ED%84%B0%EB%94%94-1%EC%A3%BC%EC%B0%A8-%EB%B3%B5%EC%8A%B5">¶</a></h4><h4 id="Chapter3.-%EC%A2%85%ED%95%A9-%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C-(%EB%AC%B8%EC%9E%90%EC%97%B4-%EA%B4%80%EB%A0%A8)">Chapter3. 종합 연습문제 (문자열 관련)<a class="anchor-link" href="#Chapter3.-%EC%A2%85%ED%95%A9-%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C-(%EB%AC%B8%EC%9E%90%EC%97%B4-%EA%B4%80%EB%A0%A8)">¶</a></h4><p>A. str() — 자료형을 문자열로 변환</p>
-<ol>
-<li>정수 256을 문자열로 바꾸고 길이를 구하시오.</li>
-<li>불리언 True를 문자열로 변환한 뒤, 결과 문자열의 첫 글자만 출력하시오.</li>
-<li>리스트 [1, 2, 3]을 str()로 변환했을 때 양끝에 붙는 문자를 쓰시오.</li>
-<li>float 3.14를 str()로 변환한 결과와 int 3을 str()로 변환한 결과의 차이를 설명하시오.</li>
-<li>다음 코드의 출력 결과를 쓰시오. print(str([10, 20])[1:-1])</li>
-</ol>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=93263210">
+<main><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=9bcc6214">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span> 
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. 정수 256을 문자열로 바꾸고 길이를 구하시오.</span>
+
+<span class="n">intA</span> <span class="o">=</span> <span class="mi">256</span>
+<span class="n">strA</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">intA</span><span class="p">)</span>
+<span class="n">lenA</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">strA</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"정수 </span><span class="si">{</span><span class="n">intA</span><span class="si">}</span><span class="s2">의 문자열은 '</span><span class="si">{</span><span class="n">strA</span><span class="si">}</span><span class="s2">'이고 길이는 </span><span class="si">{</span><span class="n">lenA</span><span class="si">}</span><span class="s2">입니다."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </div>
 </div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d2e19dfd">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>B. find() / rfind() — 부분 문자열 위치 찾기</p>
-<ol start="6">
-<li>"banana".find("an")의 반환값을 쓰시오.</li>
-<li>"banana".rfind("an")의 반환값을 쓰시오.</li>
-<li>"hello".find("x")가 반환하는 값과 그 의미를 쓰시오.</li>
-<li>"abcabc".find("abc", 1)의 결과를 쓰시오.</li>
-<li>"python programming".find("gram")의 반환값을 쓰시오.</li>
-<li>find()와 index()의 차이(찾지 못했을 때 동작)를 쓰시오.</li>
-</ol>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>정수 256의 문자열은 '256'이고 길이는 3입니다.
+</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=e585d916">
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=98c7dd9e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span> 
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 2. 불리언 True를 문자열로 변환한 뒤, 결과 문자열의 첫 글자만 출력하시오.</span>
+<span class="n">boolA</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="n">strA</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">boolA</span><span class="p">)</span>
+<span class="n">indexA</span> <span class="o">=</span> <span class="n">strA</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"boolA </span><span class="si">{</span><span class="n">boolA</span><span class="si">}</span><span class="s2">의 문자열 형태는 '</span><span class="si">{</span><span class="n">strA</span><span class="si">}</span><span class="s2">'이고, 반환된 첫 글자는 </span><span class="si">{</span><span class="n">indexA</span><span class="si">}</span><span class="s2">입니다."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </div>
 </div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e57317fa">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>C. replace() — 문자열 치환</p>
-<ol start="12">
-<li>"apple apple banana".replace("apple", "orange")의 결과를 쓰시오.</li>
-<li>"aabbaa".replace("aa", "xx", 1)의 결과를 쓰시오.</li>
-<li>"2026-12-20".replace("-", "/")의 결과를 쓰시오.</li>
-<li>"hello world".replace("l", "L", 2)의 결과를 쓰시오.</li>
-<li>"abcabc".replace("abc", "")의 결과를 쓰시오.</li>
-<li>replace()는 원본 문자열을 바꾸는지, 새 문자열을 반환하는지 쓰시오.</li>
-</ol>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>boolA True의 문자열 형태는 'True'이고, 반환된 첫 글자는 T입니다.
+</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=4e47d00e">
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=bb6be204">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [30]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span> 
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 3. 리스트 [1, 2, 3]을 str()로 변환했을 때 양끝에 붙는 문자를 쓰시오.</span>
+<span class="n">listA</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span>
+<span class="n">strA</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">listA</span><span class="p">)</span>
+<span class="n">lenA</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">strA</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"listA [1, 2, 3]를 문자열로 바꾼 결과는 '</span><span class="si">{</span><span class="n">strA</span><span class="si">}</span><span class="s2">'입니다."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"데이터 타입을 확인해 보면 </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">strA</span><span class="p">)</span><span class="si">}</span><span class="s2">로 변환되었음을 확인할 수 있습니다."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"변환된 텍스트 '</span><span class="si">{</span><span class="n">strA</span><span class="si">}</span><span class="s2">'의 길이는 공백을 포함하여 </span><span class="si">{</span><span class="n">lenA</span><span class="si">}</span><span class="s2">입니다."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"변환된 [1, 2, 3]의 양끝에 있는 문자는 각각 '</span><span class="si">{</span><span class="n">strA</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">'와 '</span><span class="si">{</span><span class="n">strA</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2">'입니다."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </div>
 </div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=83c6f791">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>D. join() — iterable을 하나의 문자열로 연결</p>
-<ol start="18">
-<li>"-".join(["2026", "12", "20"])의 결과를 쓰시오.</li>
-<li>"".join(["a", "b", "c"])의 결과를 쓰시오.</li>
-<li>", ".join(["김철수", "이영희", "박민수"])의 결과를 쓰시오.</li>
-<li>" ".join("abc")의 결과를 쓰시오.</li>
-<li>"|".join([1, 2, 3])이 오류를 내는 이유를 쓰시오.</li>
-<li>"\n".join(["line1", "line2", "line3"])의 결과를 쓰시오.</li>
-</ol>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>listA [1, 2, 3]를 문자열로 바꾼 결과는 '[1, 2, 3]'입니다.
+데이터 타입을 확인해 보면 &lt;class 'str'&gt;로 변환되었음을 확인할 수 있습니다.
+변환된 텍스트 '[1, 2, 3]'의 길이는 공백을 포함하여 9입니다.
+변환된 [1, 2, 3]의 양끝에 있는 문자는 각각 '['와 ']'입니다.
+</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=f6d3c31a">
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a9089c41">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [78]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span> 
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 4. float 3.14를 str()로 변환한 결과와 int 3을 str()로 변환한 결과의 차이를 설명하시오.</span>
+<span class="n">floatNum1</span> <span class="o">=</span> <span class="mf">3.14</span>
+<span class="n">intNum2</span> <span class="o">=</span> <span class="mi">3</span>
+<span class="n">strNum1</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">floatNum1</span><span class="p">)</span>
+<span class="n">strNum2</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">intNum2</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"실수 </span><span class="si">{</span><span class="n">floatNum1</span><span class="si">}</span><span class="s2">을 str() 형태로 바꾼 결과는 </span><span class="si">{</span><span class="s2">" / "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">strNum1</span><span class="p">)</span><span class="si">}</span><span class="s2">입니다. </span><span class="se">\t</span><span class="s2">변환된 type: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">strNum1</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"정수 </span><span class="si">{</span><span class="n">intNum2</span><span class="si">}</span><span class="s2">을 str() 형태로 바꾼 결과는 '</span><span class="si">{</span><span class="n">strNum2</span><span class="si">}</span><span class="s2">'입니다. </span><span class="se">\t</span><span class="s2">변환된 type: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">strNum2</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"각각의 숫자는 숫자 자체가 아닌 문자로 변경되었습니다."</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">8</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"차이 설명"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span><span class="o">*</span><span class="mi">8</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">()</span>
+<span class="n">strNum3</span> <span class="o">=</span> <span class="n">strNum1</span> <span class="o">+</span> <span class="n">strNum2</span>
+<span class="n">floatNum3</span> <span class="o">=</span> <span class="n">floatNum1</span> <span class="o">+</span> <span class="n">intNum2</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"'floatNum1 = 3.14'의 경우 문자 </span><span class="si">{</span><span class="s2">" / "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">strNum1</span><span class="p">)</span><span class="si">}</span><span class="s2">로 각각 변경되었습니다."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"'intNum2 = 3'의 경우 문자 </span><span class="si">{</span><span class="n">strNum2</span><span class="si">}</span><span class="s2">으로 변경되었습니다."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"2개의 문자 </span><span class="si">{</span><span class="n">strNum1</span><span class="si">}</span><span class="s2"> 와 </span><span class="si">{</span><span class="n">strNum2</span><span class="si">}</span><span class="s2"> 의 덧셈: </span><span class="si">{</span><span class="n">strNum1</span><span class="si">}</span><span class="s2"> + </span><span class="si">{</span><span class="n">strNum2</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="n">strNum3</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"3.14 바로 뒤에 3이 연결되어 </span><span class="si">{</span><span class="n">strNum3</span><span class="si">}</span><span class="s2">으로 출력된 것을 볼 수 있습니다. 즉, 두 개의 문자가 단순히 이어붙여진 것입니다."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"실수 </span><span class="si">{</span><span class="n">floatNum1</span><span class="si">}</span><span class="s2">와 정수 </span><span class="si">{</span><span class="n">intNum2</span><span class="si">}</span><span class="s2">의 덧셈이라면 </span><span class="si">{</span><span class="n">floatNum1</span><span class="si">}</span><span class="s2"> + </span><span class="si">{</span><span class="n">intNum2</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="nb">round</span><span class="p">(</span><span class="n">floatNum3</span><span class="p">,</span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s2">가 되어 출력됩니다. "</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </div>
 </div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=23812b5b">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>실수 3.14을 str() 형태로 바꾼 결과는 3 / . / 1 / 4입니다. 	변환된 type: &lt;class 'str'&gt;
+정수 3을 str() 형태로 바꾼 결과는 '3'입니다. 	변환된 type: &lt;class 'str'&gt;
+각각의 숫자는 숫자 자체가 아닌 문자로 변경되었습니다.
+
+========
+차이 설명
+========
+
+'floatNum1 = 3.14'의 경우 문자 3 / . / 1 / 4로 각각 변경되었습니다.
+'intNum2 = 3'의 경우 문자 3으로 변경되었습니다.
+2개의 문자 3.14 와 3 의 덧셈: 3.14 + 3 = 3.143
+3.14 바로 뒤에 3이 연결되어 3.143으로 출력된 것을 볼 수 있습니다. 즉, 두 개의 문자가 단순히 이어붙여진 것입니다.
+실수 3.14와 정수 3의 덧셈이라면 3.14 + 3 = 6.14가 되어 출력됩니다. 
+</pre>
 </div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>E. strip() / lstrip() / rstrip() — 양쪽·왼쪽·오른쪽 공백 제거</p>
-<ol start="24">
-<li>" hello ".strip()의 결과를 쓰시오.</li>
-<li>" hello ".lstrip()의 결과를 쓰시오.</li>
-<li>" hello ".rstrip()의 결과를 쓰시오.</li>
-<li>"hello".strip("*")의 결과를 쓰시오.</li>
-<li>"xyxyhelloxy".lstrip("xy")의 결과를 쓰시오.</li>
-<li>"abc".strip()처럼 제거할 문자가 없을 때 반환값을 쓰시오.</li>
-</ol>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=2197abf9">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=10ad17c9">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [1]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span> 
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 5. 다음 코드의 출력 결과를 쓰시오. print(str([10, 20])[1:-1])</span>
+<span class="n">listA</span> <span class="o">=</span> <span class="p">[</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">]</span>
+<span class="n">strAA</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">listA</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"- print(str([10, 20])[1:-1])의 결과는 </span><span class="si">{</span><span class="n">strAA</span><span class="p">[</span><span class="mi">1</span><span class="p">:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"- 리스트 </span><span class="si">{</span><span class="n">listA</span><span class="si">}</span><span class="s2">의 각 값을 문자열로 변환한 뒤 모두 출력한다. 2개의 값을 가지고 있으므로 첫 문자는 </span><span class="si">{</span><span class="nb">str</span><span class="p">(</span><span class="n">listA</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span><span class="si">}</span><span class="s2">이고 두 번째 문자는 </span><span class="si">{</span><span class="nb">str</span><span class="p">(</span><span class="n">listA</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span><span class="si">}</span><span class="s2">이다."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"- 출력된 값들은 숫자가 아니고 문자임에 주의하시오."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </div>
 </div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>- print(str([10, 20])[1:-1])의 결과는 10, 20
+- 리스트 [10, 20]의 각 값을 문자열로 변환한 뒤 모두 출력한다. 2개의 값을 가지고 있으므로 첫 문자는 10이고 두 번째 문자는 20이다.
+- 출력된 값들은 숫자가 아니고 문자임에 주의하시오.
+</pre>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a982d2eb">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>F. split() / splitlines() — 문자열 나누기</p>
-<ol start="30">
-<li>"a,b,c".split(",")의 결과를 쓰시오.</li>
-<li>"x,y,".split(",")의 결과를 쓰시오.</li>
-<li>"a\nb\nc".splitlines()의 결과를 쓰시오.</li>
-<li>"2026-12-20</li>
-<li>".split("-")의 결과를 쓰시오.</li>
-<li>"".split(",")의 결과를 쓰시오.</li>
-</ol>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=e75424af">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span> 
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0476e654">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>G. startswith() / endswith() — 접두사·접미사 확인</p>
-<ol start="36">
-<li>"report.txt".endswith(".txt")의 반환값을 쓰시오.</li>
-<li>"2026-12-20.startswith("2026")의 반환값을 쓰시오.</li>
-<li>"hello.py".endswith((".py", ".txt"))의 반환값을 쓰시오.</li>
-<li>"image.PNG".endswith(".png")의 반환값을 쓰시오.</li>
-<li>"abc".startswith("b")의 반환값을 쓰시오.</li>
-<li>endswith()에 튜플을 전달할 수 있는지 쓰시오.</li>
-</ol>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=35c00d91">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span> 
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ec40015f">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>H. upper() / lower() / swapcase() / capitalize() — 대소문자 변환</p>
-<ol start="42">
-<li>"Hello World".upper()의 결과를 쓰시오.</li>
-<li>"Hello World".lower()의 결과를 쓰시오.</li>
-<li>"Hello World".swapcase()의 결과를 쓰시오.</li>
-<li>"hello world".capitalize()의 결과를 쓰시오.</li>
-<li>"PYTHON".lower().upper()의 결과를 쓰시오.</li>
-<li>"aBc".swapcase()의 결과를 쓰시오.</li>
-</ol>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=00f62cd4">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span> 
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=432bd089">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>I. count() — 부분 문자열 개수 세기</p>
-<ol start="48">
-<li>"banana".count("a")의 결과를 쓰시오.</li>
-<li>"banana".count("an")의 결과를 쓰시오.</li>
-<li>"aaaa".count("aa")의 결과를 쓰시오.</li>
-<li>"hello".count("l", 0, 3)의 결과를 쓰시오.</li>
-<li>"abcabc".count("abc")의 결과를 쓰시오.</li>
-<li>"".count("x")의 결과를 쓰시오.</li>
-</ol>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=c88dc9e3">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span> 
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=99bae393">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>J. format() / f-string — 문자열 포매팅</p>
-<ol start="54">
-<li>"{}님, 환영합니다".format("철수")의 결과를 쓰시오.</li>
-<li>"{0} {1}".format("A", "B")의 결과를 쓰시오.</li>
-<li>"{name}의 점수는 {score}점".format(name="민수", score=90)의 결과를 쓰시오.</li>
-<li>f-string을 사용해 x = 5일 때 "x는 5입니다"를 만드는 식을 쓰시오.</li>
-<li>"{:0&gt;5}".format(42)의 결과를 쓰시오.</li>
-<li>"{:.2f}".format(3.14159)의 결과를 쓰시오.</li>
-</ol>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=1c02c385">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span> 
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0df99f0e">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>K. is 계열 검사 함수 — isdigit(), isalpha(), isalnum(), isspace(), islower(), isupper()</p>
-<ol start="60">
-<li>"123".isdigit()의 반환값을 쓰시오.</li>
-<li>"abc".isalpha()의 반환값을 쓰시오.</li>
-<li>"abc123".isalnum()의 반환값을 쓰시오.</li>
-<li>" ".isspace()의 반환값을 쓰시오.</li>
-<li>"ABC".islower()와 "abc".islower()의 반환값을 각각 쓰시오.</li>
-<li>"ABC".isupper()의 반환값을 쓰시오.</li>
-<li>"한글".isalpha()의 반환값을 쓰시오.</li>
-</ol>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=dc33154a">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span> 
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ee362432">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>L. encode() / decode() — 인코딩 변환</p>
-<ol start="67">
-<li>"안녕하세요".encode("utf-8")의 결과 타입을 쓰시오.</li>
-<li>"hello".encode("utf-8")의 결과를 쓰시오.</li>
-<li>b"hello".decode("utf-8")의 결과를 쓰시오.</li>
-<li>"가".encode("utf-8")의 바이트 길이를 쓰시오.</li>
-<li>"hello".encode("ascii")의 결과를 쓰시오.</li>
-<li>encode()와 decode()가 서로 반대 역할인지 쓰시오</li>
-</ol>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=24785de1">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span> 
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ae3b3b92">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>M. len() — 문자열 길이</p>
-<ol start="73">
-<li>len("python")의 결과를 쓰시오.</li>
-<li>len("")의 결과를 쓰시오.</li>
-<li>len("가나다")의 결과를 쓰시오.</li>
-<li>len("a b c")의 결과를 쓰시오.</li>
-<li>len("hello\n")의 결과를 쓰시오.</li>
-<li>len()은 공백 문자도 길이에 포함하는지 쓰시오.</li>
-</ol>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=b0c342b5">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span> 
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6f23308a">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>N. 종합 연습문제</p>
-<ol start="79">
-<li>" Apple, Banana, Cherry "에서 양쪽 공백을 제거하고, 쉼표 기준으로 나눈 뒤 각 항목의 앞뒤 공백을 제거해 리스트로 만드시오.</li>
-<li>"2026-12-20"에서 -를 /로 바꾸고, 연도만 추출하시오.</li>
-<li>"hello world"에서 world를 python으로 바꾸고, 결과를 모두 대문자로 출력하시오.</li>
-<li>"report_final_v2.txt"가 .txt로 끝나는지 확인하고, 끝나면 파일명에서 확장자를 제거한 부분을 출력하시오.</li>
-<li>"사과-배-포도"를 -로 나눈 뒤 다시 , 로 연결해 "사과, 배, 포도"를 만드시오.</li>
-<li>" 00123 "에서 공백을 제거한 뒤, 문자열이 모두 숫자인지 확인하고, 맞으면 int로 변환하시오.</li>
-<li>"abcabcabc"에서 "abc"의 개수를 세고, 첫 번째 "abc"의 시작 인덱스를 구하시오.</li>
-<li>"name: Kim, age: 20"에서 age: 뒤의 숫자를 추출해 "나이는 20세" 형식으로 출력하시오.</li>
-<li>"Hello, World!"를 "world, hello!"처럼 첫 글자만 소문자로 바꾸고, 쉼표 뒤 단어를 앞으로 옮겨 출력하시오.</li>
-<li>"2026-12-20 02:15"에서 날짜와 시간을 공백으로 나눈 뒤, 시간 부분에서 :를 제거해 "0215"를 만드시오</li>
-</ol>
 </div>
 </div>
 </div>
