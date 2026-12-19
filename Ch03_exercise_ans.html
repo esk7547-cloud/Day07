@@ -7803,7 +7803,8 @@ a.anchor-link {
 <div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. 정수 256을 문자열로 바꾸고 길이를 구하시오.</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># A. str() - 자료형을 문자열로 변환</span>
+<span class="c1"># 1. 정수 256을 문자열로 바꾸고 길이를 구하시오.</span>
 
 <span class="n">intA</span> <span class="o">=</span> <span class="mi">256</span>
 <span class="n">strA</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">intA</span><span class="p">)</span>
@@ -7988,6 +7989,261 @@ a.anchor-link {
 <pre>- print(str([10, 20])[1:-1])의 결과는 10, 20
 - 리스트 [10, 20]의 각 값을 문자열로 변환한 뒤 모두 출력한다. 2개의 값을 가지고 있으므로 첫 문자는 10이고 두 번째 문자는 20이다.
 - 출력된 값들은 숫자가 아니고 문자임에 주의하시오.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2f6508e0">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># B. find() / rfind() - 부분 문자열 찾기</span>
+<span class="c1"># 6. "banana".find("an")의 반환값을 쓰시오.</span>
+
+<span class="n">txt1</span> <span class="o">=</span> <span class="s2">"banana"</span>
+<span class="n">resultTxt</span> <span class="o">=</span> <span class="n">txt1</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s2">"an"</span><span class="p">)</span>
+<span class="n">indexTxt1</span> <span class="o">=</span>  <span class="s2">"""</span>
+<span class="s2"> b   a   n   a   n   a</span>
+<span class="s2">[0] [1] [2] [3] [4] [5]</span>
+<span class="s2">"""</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">indexTxt1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"문자 an이 있는 첫 번째 index는 </span><span class="si">{</span><span class="n">resultTxt</span><span class="si">}</span><span class="s2">이다. an이 시작되는 첫 번째 위치를 반환한다. 두 번째 index는 </span><span class="si">{</span><span class="n">resultTxt</span><span class="o">+</span><span class="mi">2</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>
+ b   a   n   a   n   a
+[0] [1] [2] [3] [4] [5]
+
+문자 an이 있는 첫 번째 index는 1이다. an이 시작되는 첫 번째 위치를 반환한다. 두 번째 index는 3.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=42c82498">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 7. "banana".rfind("an")의 반환값을 쓰시오.</span>
+<span class="n">txt2</span> <span class="o">=</span> <span class="s2">"banana"</span>
+<span class="n">resultTxt2</span> <span class="o">=</span> <span class="n">txt2</span><span class="o">.</span><span class="n">rfind</span><span class="p">(</span><span class="s2">"an"</span><span class="p">)</span>
+<span class="n">indexTxt2</span> <span class="o">=</span>  <span class="s2">"""</span>
+<span class="s2"> b   a   n   a   n   a</span>
+<span class="s2">[0] [1] [2] [3] [4] [5]</span>
+<span class="s2">"""</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">indexTxt2</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"문자 an이 있는 두 번째 index는 </span><span class="si">{</span><span class="n">resultTxt2</span><span class="si">}</span><span class="s2">이다. an이 시작되는 두 번째 위치를 반환한다. 첫 번째 index는 </span><span class="si">{</span><span class="n">resultTxt</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>
+ b   a   n   a   n   a
+[0] [1] [2] [3] [4] [5]
+
+문자 an이 있는 두 번째 index는 3이다. an이 시작되는 두 번째 위치를 반환한다. 첫 번째 index는 1.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0f241407">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 8. "hello".find("x")가 반환하는 값과 그 의미를 쓰시오.</span>
+<span class="n">txtHello</span> <span class="o">=</span> <span class="s2">"hello"</span>
+<span class="n">returnTxt</span> <span class="o">=</span> <span class="n">txtHello</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"returnTxt = </span><span class="si">{</span><span class="n">returnTxt</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'"hello".find("x")가 반환하는 값은 문자 x가 시작되는 위치를 반환한다. 현재 주어진 텍스트 hello에는 문자 x가 없으므로 </span><span class="si">{</span><span class="n">returnTxt</span><span class="si">}</span><span class="s1">을 반환한다.'</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>returnTxt = -1
+"hello".find("x")가 반환하는 값은 문자 x가 시작되는 위치를 반환한다. 현재 주어진 텍스트 hello에는 문자 x가 없으므로 -1을 반환한다.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4fb8b506">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [30]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># "abcabc".find("abc", 1)의 결과를 쓰시오.</span>
+<span class="n">txt_abcabc</span> <span class="o">=</span> <span class="s2">"abcabc"</span>
+<span class="n">indexTxt</span> <span class="o">=</span> <span class="s2">"""</span>
+<span class="s2"> a   b   c   a   b   c</span>
+<span class="s2">[0] [1] [2] [3] [4] [5]</span>
+<span class="s2">"""</span>
+
+<span class="n">returnTxt_abc</span> <span class="o">=</span> <span class="n">txt_abcabc</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s2">"abc"</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">indexTxt</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"index 1 이후부터 문자 abc가 시작되는 위치는 </span><span class="si">{</span><span class="n">returnTxt_abc</span><span class="si">}</span><span class="s2">이다. "</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>
+ a   b   c   a   b   c
+[0] [1] [2] [3] [4] [5]
+
+index 1 이후부터 문자 abc가 시작되는 위치는 3이다. 
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=69eb09b4">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [32]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># "python programming".find("gram")의 반환값을 쓰시오.</span>
+<span class="n">txt_python</span> <span class="o">=</span> <span class="s2">"python programming"</span>
+<span class="n">indexTxt_gram</span> <span class="o">=</span> <span class="s2">"""</span>
+<span class="s2"> p   y   t   h   o   n       p   r   o   g    r    a    m    m    i    n    g</span>
+<span class="s2">[0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17]</span>
+<span class="s2">"""</span>
+
+<span class="n">returnTxt_gram</span> <span class="o">=</span> <span class="n">txt_python</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s2">"gram"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">indexTxt_gram</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"returnTxt_gram = </span><span class="si">{</span><span class="n">returnTxt_gram</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"문자 gram이 시작되는 위치는 </span><span class="si">{</span><span class="n">returnTxt_gram</span><span class="si">}</span><span class="s2">이다. "</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>
+ p   y   t   h   o   n       p   r   o   g    r    a    m    m    i    n    g
+[0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17]
+
+returnTxt_gram = 10
+문자 gram이 시작되는 위치는 10이다. 
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4f392b5d">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [52]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 11. find()와 index()의 차이(찾지 못했을 때 동작)를 쓰시오.</span>
+<span class="n">s</span> <span class="o">=</span> <span class="s1">'spam, spam, spam'</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s1">'sp'</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>   <span class="c1"># 6</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="s1">'sp'</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>  <span class="c1"># 6</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"index() 함수는 find() 함수와 비슷하지만 index() 함수는 ValueError 오류를 발생시킨다."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"find()함수는 문자열에서 찾고자 하는 텍스트의 첫 번째 index를 반환한다. 만일 찾고자 하는 문자가 없으면 -1을 반환한다."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">()</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"+"</span><span class="o">*</span><span class="mi">15</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"프로그램 예시"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"+"</span><span class="o">*</span><span class="mi">15</span><span class="p">)</span>
+<span class="n">s</span> <span class="o">=</span> <span class="s1">'spam, adamyx'</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"s = </span><span class="si">{</span><span class="n">s</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"s.find('xy') 실행 결과 반환값: </span><span class="si">{</span><span class="n">s</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s1">'xy'</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"s.index('xy') 실행 결과: </span><span class="si">{</span><span class="n">s</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="s1">'xy'</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"오류가 발생하였습니다. &lt;-- 찾는 문자열이 없어서 s.index('xy') 함수가 실행되지 못하고 ValueError 오류 메시지를 출력한다."</span><span class="p">)</span>
+
+<span class="k">finally</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"프로그램을 종료합니다."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>6
+6
+index() 함수는 find() 함수와 비슷하지만 index() 함수는 ValueError 오류를 발생시킨다.
+find()함수는 문자열에서 찾고자 하는 텍스트의 첫 번째 index를 반환한다. 만일 찾고자 하는 문자가 없으면 -1을 반환한다.
+
++++++++++++++++
+프로그램 예시
++++++++++++++++
+s = spam, adamyx
+s.find('xy') 실행 결과 반환값: -1
+오류가 발생하였습니다. &lt;-- 찾는 문자열이 없어서 s.index('xy') 함수가 실행되지 못하고 ValueError 오류 메시지를 출력한다.
+프로그램을 종료합니다.
 </pre>
 </div>
 </div>
