@@ -7999,7 +7999,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [62]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># B. find() / rfind() - 부분 문자열 찾기</span>
@@ -8007,12 +8007,13 @@ a.anchor-link {
 
 <span class="n">txt1</span> <span class="o">=</span> <span class="s2">"banana"</span>
 <span class="n">resultTxt</span> <span class="o">=</span> <span class="n">txt1</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s2">"an"</span><span class="p">)</span>
+<span class="n">resultTxt1</span> <span class="o">=</span> <span class="n">txt1</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s2">"an"</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
 <span class="n">indexTxt1</span> <span class="o">=</span>  <span class="s2">"""</span>
 <span class="s2"> b   a   n   a   n   a</span>
 <span class="s2">[0] [1] [2] [3] [4] [5]</span>
 <span class="s2">"""</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">indexTxt1</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"문자 an이 있는 첫 번째 index는 </span><span class="si">{</span><span class="n">resultTxt</span><span class="si">}</span><span class="s2">이다. an이 시작되는 첫 번째 위치를 반환한다. 두 번째 index는 </span><span class="si">{</span><span class="n">resultTxt</span><span class="o">+</span><span class="mi">2</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"문자 an이 있는 첫 번째 index는 </span><span class="si">{</span><span class="n">resultTxt</span><span class="si">}</span><span class="s2">이다. an이 시작되는 첫 번째 위치를 반환한다. 두 번째 index는 </span><span class="si">{</span><span class="n">resultTxt1</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8040,12 +8041,12 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [61]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 7. "banana".rfind("an")의 반환값을 쓰시오.</span>
 <span class="n">txt2</span> <span class="o">=</span> <span class="s2">"banana"</span>
-<span class="n">resultTxt2</span> <span class="o">=</span> <span class="n">txt2</span><span class="o">.</span><span class="n">rfind</span><span class="p">(</span><span class="s2">"an"</span><span class="p">)</span>
+<span class="n">resultTxt2</span> <span class="o">=</span> <span class="n">txt2</span><span class="o">.</span><span class="n">rfind</span><span class="p">(</span><span class="s2">"an"</span><span class="p">,</span><span class="mi">2</span><span class="p">)</span>
 <span class="n">indexTxt2</span> <span class="o">=</span>  <span class="s2">"""</span>
 <span class="s2"> b   a   n   a   n   a</span>
 <span class="s2">[0] [1] [2] [3] [4] [5]</span>
@@ -8244,6 +8245,415 @@ s = spam, adamyx
 s.find('xy') 실행 결과 반환값: -1
 오류가 발생하였습니다. &lt;-- 찾는 문자열이 없어서 s.index('xy') 함수가 실행되지 못하고 ValueError 오류 메시지를 출력한다.
 프로그램을 종료합니다.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=185175d7">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [68]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># C. replace() — 문자열 치환</span>
+<span class="c1"># 12. "apple apple banana".replace("apple", "orange")의 결과를 쓰시오.</span>
+<span class="n">sourceTxt</span> <span class="o">=</span> <span class="s2">"apple apple banana"</span>
+<span class="n">replaceTxt</span> <span class="o">=</span> <span class="n">sourceTxt</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"apple"</span><span class="p">,</span> <span class="s2">"orange"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"'apple apple banana' 에서 'apple'을 'orange'로 바꾼 결과는 </span><span class="si">{</span><span class="n">replaceTxt</span><span class="si">}</span><span class="s2">입니다."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>'apple apple banana' 에서 'apple'을 'orange'로 바꾼 결과는 orange orange banana입니다.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e6572530">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [69]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 13. "aabbaa".replace("aa", "xx", 1)의 결과를 쓰시오.</span>
+<span class="n">sourceTxt1</span> <span class="o">=</span> <span class="s2">"aabbaa"</span>
+<span class="n">replaceTxt1</span> <span class="o">=</span> <span class="n">sourceTxt1</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"aa"</span><span class="p">,</span> <span class="s2">"xx"</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"'sourceTxt1' 에서 첫 번째 'aa'를 'xx'로 바꾼 결과는 </span><span class="si">{</span><span class="n">replaceTxt1</span><span class="si">}</span><span class="s2">입니다."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>'sourceTxt1' 에서 첫 번째 'aa'를 'xx'로 바꾼 결과는 xxbbaa입니다.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=41d7b7bf">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [67]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 14. "2026-12-20".replace("-", "/")의 결과를 쓰시오.</span>
+<span class="n">sourceTxt2</span> <span class="o">=</span> <span class="s2">"2026-12-20"</span>
+<span class="n">replaceTxt2</span> <span class="o">=</span> <span class="n">sourceTxt2</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"-"</span><span class="p">,</span> <span class="s2">"/"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"'</span><span class="si">{</span><span class="n">sourceTxt2</span><span class="si">}</span><span class="s2">' 에서 '-'를 '/'로 바꾼 결과는 </span><span class="si">{</span><span class="n">replaceTxt2</span><span class="si">}</span><span class="s2">입니다."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>'2026-12-20' 에서 '-'를 '/'로 바꾼 결과는 2026/12/20입니다.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=501ddc55">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [73]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 15. "hello world".replace("l", "L", 2)의 결과를 쓰시오.</span>
+<span class="n">sourceTxt3</span> <span class="o">=</span> <span class="s2">"hello world"</span>
+<span class="n">replaceTxt3</span> <span class="o">=</span> <span class="n">sourceTxt3</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"l"</span><span class="p">,</span> <span class="s2">"L"</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"'sourceTxt3' 에서 처음으로 나타나는 두 글자 'l'를 'L'로 바꾼 결과는 </span><span class="si">{</span><span class="n">replaceTxt3</span><span class="si">}</span><span class="s2">입니다."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>'sourceTxt3' 에서 처음으로 나타나는 두 글자 'l'를 'L'로 바꾼 결과는 heLLo world입니다.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=07573d54">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [76]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 16. "abcabc".replace("abc", "")의 결과를 쓰시오.</span>
+<span class="n">sourceTxt4</span> <span class="o">=</span> <span class="s2">"abcabc"</span>
+<span class="n">replaceTxt4</span> <span class="o">=</span> <span class="n">sourceTxt4</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"abc"</span><span class="p">,</span> <span class="s2">""</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"'</span><span class="si">{</span><span class="n">sourceTxt4</span><span class="si">}</span><span class="s2">' 에서 'abc'를 </span><span class="se">\"\"</span><span class="s2">로 바꾼 결과는 '</span><span class="si">{</span><span class="n">replaceTxt4</span><span class="si">}</span><span class="s2">'입니다."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>'abcabc' 에서 'abc'를 ""로 바꾼 결과는 ''입니다.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8c07de00">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [90]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 17. replace()는 원본 문자열을 바꾸는지, 새 문자열을 반환하는지 쓰시오.</span>
+<span class="n">sourceTxt5</span> <span class="o">=</span> <span class="s2">"abcabc"</span>
+<span class="n">replaceTxt5</span> <span class="o">=</span> <span class="n">sourceTxt5</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"abc"</span><span class="p">,</span> <span class="s2">""</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="nb">repr</span><span class="p">(</span><span class="n">sourceTxt5</span><span class="p">)</span><span class="si">}</span><span class="s2"> 에서 'abc'를 </span><span class="se">\'\'</span><span class="s2">로 바꾼 결과는 </span><span class="si">{</span><span class="nb">repr</span><span class="p">(</span><span class="n">replaceTxt5</span><span class="p">)</span><span class="si">}</span><span class="s2">입니다."</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">sourceTxt5</span> <span class="o">==</span> <span class="n">replaceTxt5</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="nb">repr</span><span class="p">(</span><span class="n">sourceTxt4</span><span class="p">)</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="nb">repr</span><span class="p">(</span><span class="n">replaceTxt5</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"원본은 바뀌었습니다."</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="nb">repr</span><span class="p">(</span><span class="n">sourceTxt5</span><span class="p">)</span><span class="si">}</span><span class="s2"> != </span><span class="si">{</span><span class="nb">repr</span><span class="p">(</span><span class="n">replaceTxt5</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"원본은 바뀌지 읺았고 새로운 문자열을 반환했습니다."</span><span class="p">)</span>
+    
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"원본 텍스트의 내용은 </span><span class="si">{</span><span class="nb">repr</span><span class="p">(</span><span class="n">sourceTxt5</span><span class="p">)</span><span class="si">}</span><span class="s2">이고, 바뀐 텍스트의 내용은 </span><span class="si">{</span><span class="nb">repr</span><span class="p">(</span><span class="n">replaceTxt5</span><span class="p">)</span><span class="si">}</span><span class="s2">입니다."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>'abcabc' 에서 'abc'를 ''로 바꾼 결과는 ''입니다.
+'abcabc' != ''
+원본은 바뀌지 읺았고 새로운 문자열을 반환했습니다.
+원본 텍스트의 내용은 'abcabc'이고, 바뀐 텍스트의 내용은 ''입니다.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5e74d771">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [111]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># D. join() — iterable을 하나의 문자열로 연결</span>
+<span class="c1"># 18. "-".join(["2026", "12", "20"])의 결과를 쓰시오.</span>
+<span class="n">txtJoin1</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"2026"</span><span class="p">,</span> <span class="s2">"12"</span><span class="p">,</span> <span class="s2">"20"</span><span class="p">]</span>
+<span class="n">resultJoin1</span> <span class="o">=</span> <span class="s2">"-"</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">txtJoin1</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"resultJoin1 = </span><span class="si">{</span><span class="n">resultJoin1</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"리스트 </span><span class="si">{</span><span class="n">txtJoin1</span><span class="si">}</span><span class="s2">을 '-'로 연결한 결과는 </span><span class="si">{</span><span class="nb">repr</span><span class="p">(</span><span class="n">resultJoin1</span><span class="p">)</span><span class="si">}</span><span class="s2">입니다."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>resultJoin1 = 2026-12-20
+리스트 ['2026', '12', '20']을 '-'로 연결한 결과는 '2026-12-20'입니다.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e2325e86">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [110]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 19. "".join(["a", "b", "c"])의 결과를 쓰시오.</span>
+<span class="n">txtJoin2</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">,</span> <span class="s2">"c"</span><span class="p">]</span>
+<span class="n">resultJoin2</span> <span class="o">=</span> <span class="s2">""</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">txtJoin2</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"resultJoin2 = </span><span class="si">{</span><span class="n">resultJoin2</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"리스트 </span><span class="si">{</span><span class="n">txtJoin2</span><span class="si">}</span><span class="s2">을 ''로 연결한 결과는 </span><span class="si">{</span><span class="nb">repr</span><span class="p">(</span><span class="n">resultJoin2</span><span class="p">)</span><span class="si">}</span><span class="s2">입니다."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>resultJoin2 = abc
+리스트 ['a', 'b', 'c']을 ''로 연결한 결과는 'abc'입니다.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=77cc966c">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [109]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 20. ", ".join(["김철수", "이영희", "박민수"])의 결과를 쓰시오.</span>
+<span class="n">txtJoin3</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"김철수"</span><span class="p">,</span> <span class="s2">"이영희"</span><span class="p">,</span> <span class="s2">"박민수"</span><span class="p">]</span>
+<span class="n">resultJoin3</span> <span class="o">=</span> <span class="s2">", "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">txtJoin3</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"resultJoin3 = </span><span class="si">{</span><span class="n">resultJoin3</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"리스트 </span><span class="si">{</span><span class="n">txtJoin3</span><span class="si">}</span><span class="s2">을 ', '로 연결한 결과는 </span><span class="si">{</span><span class="nb">repr</span><span class="p">(</span><span class="n">resultJoin3</span><span class="p">)</span><span class="si">}</span><span class="s2">입니다."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>resultJoin3 = 김철수, 이영희, 박민수
+리스트 ['김철수', '이영희', '박민수']을 ', '로 연결한 결과는 '김철수, 이영희, 박민수'입니다.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=352be576">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [118]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 21. " ".join("abc")의 결과를 쓰시오.</span>
+<span class="n">txtJoin4</span> <span class="o">=</span> <span class="s2">"abc"</span>
+<span class="n">resultJoin4</span> <span class="o">=</span> <span class="s2">" "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">txtJoin4</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"resultJoin4 = </span><span class="si">{</span><span class="n">resultJoin4</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"리스트 </span><span class="si">{</span><span class="n">txtJoin4</span><span class="si">}</span><span class="s2">을 ' '로 연결한 결과는 </span><span class="si">{</span><span class="nb">repr</span><span class="p">(</span><span class="n">resultJoin4</span><span class="p">)</span><span class="si">}</span><span class="s2">입니다."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"각 문자에 공백을 추가해 </span><span class="si">{</span><span class="nb">repr</span><span class="p">(</span><span class="n">resultJoin4</span><span class="p">)</span><span class="si">}</span><span class="s2">로 출력됨."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>resultJoin4 = a b c
+리스트 abc을 ' '로 연결한 결과는 'a b c'입니다.
+각 문자에 공백을 추가해 'a b c'로 출력됨.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=9e1afe09">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [119]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 22. "|".join([1, 2, 3])이 오류를 내는 이유를 쓰시오.</span>
+
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">txtJoin5</span> <span class="o">=</span> <span class="s2">"|"</span><span class="o">.</span><span class="n">join</span><span class="p">([</span><span class="s1">'1'</span><span class="p">,</span> <span class="s1">'2'</span><span class="p">,</span> <span class="s1">'3'</span><span class="p">])</span>
+    <span class="n">txtJoin6</span> <span class="o">=</span> <span class="s2">"|"</span><span class="o">.</span><span class="n">join</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">])</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">txtJoin5</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">txtJoin6</span><span class="p">)</span>
+
+<span class="k">except</span> <span class="ne">TypeError</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"join() 메서드는 문자열만 연결할 수 있는데, 리스트의 요소가 문자열(str)이 아닌 정수(int)이므로 TypeError가 발생합니다."</span><span class="p">)</span>
+
+<span class="k">finally</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"프로그램이 종료되었습니다."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>join() 메서드는 문자열만 연결할 수 있는데, 리스트의 요소가 문자열(str)이 아닌 정수(int)이므로 TypeError가 발생합니다.
+프로그램이 종료되었습니다.
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=192ee3e9">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [126]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 23. "\n".join(["line1", "line2", "line3"])의 결과를 쓰시오.</span>
+<span class="n">txtJoin7</span> <span class="o">=</span> <span class="s2">"abc"</span>
+<span class="n">resultJoin7</span> <span class="o">=</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">txtJoin7</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">resultJoin7</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"리스트 </span><span class="si">{</span><span class="n">txtJoin7</span><span class="si">}</span><span class="s2">을 '</span><span class="se">\\</span><span class="s2">n'로 연결한 결과는 </span><span class="se">\n</span><span class="si">{</span><span class="n">resultJoin7</span><span class="si">}</span><span class="se">\n</span><span class="s2">입니다."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>a
+b
+c
+
+리스트 abc을 '\n'로 연결한 결과는 
+a
+b
+c
+입니다.
 </pre>
 </div>
 </div>
